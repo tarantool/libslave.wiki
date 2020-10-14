@@ -1,11 +1,11 @@
 
-| Feature      | tarantool/libslave ([1]) | vozbu/libslave ([3]) | Begun/libslave ([2]) | mambaru/libslave ([4])                | dimarik/mysqlslave ([5])
-|--------------|--------------------------|----------------------|----------------------|----------------------------------------|------------
-| Supported?   | Yes                      | Yes                  | Latest commit was 4 years ago | Latest commit was 4 years ago |
-| Decimal Type | Yes                      | Yes                  | ?                           | ?                               |
-| `binlog_checksum`  | Yes                | Yes                  | Yes                         | Yes                              |
-| `binlog_row_image` | Yes                | Yes                  | Yes                         | Yes                              |
-| Column Filter      | Yes                |                      | No                          | No                              |
+| Feature      | tarantool ([1]) | vozbu ([3]) | Begun ([2])          | mambaru ([4])                | dimarik ([5])
+|--------------|-----------------|-------------|----------------------|----------------------------------------|------------
+| Supported?   | Yes             | Yes         | Latest commit was 4 years ago | Latest commit was 4 years ago |
+| Decimal Type | Yes             | Yes         | ?                           | ?                               |
+| `binlog_checksum`  | Yes       | Yes         | Yes                         | Yes                              |
+| `binlog_row_image` | Yes       | Yes         | Yes                         | Yes                              |
+| Column Filter      | Yes       |             | No                          | No                              |
 
 [1]: https://github.com/tarantool/libslave
 [2]: https://github.com/Begun/libslave
