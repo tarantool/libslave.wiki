@@ -56,14 +56,15 @@ Status: actively maintained
 
 ## Feature comparison
 
-| Feature      | tarantool | vozbu | Begun | mambaru   | dimarik
-|--------------|-----------------|-------------|----------------------|----------------------------------------|------------
-| Supported?   | Yes             | Yes         | Latest commit was 4 years ago | Latest commit was 4 years ago | Latest commit was 2 yeas ago
-| Decimal Type | Yes             | Yes         | ?                           | ?                               |
-| `binlog_checksum`  | Yes       | Yes         | Yes                         | Yes                              |
-| `binlog_row_image` | Yes       | Yes         | Yes                         | Yes                              |
+| Feature            | tarantool | vozbu | Begun | mambaru   | dimarik
+|--------------------|-----------------|-------------|-----------------------------|---------------------------------|------------
+| Supported?         | Yes       | Yes         | Updated 4 years ago         | Updated 4 years ago             | Updated 2 yeas ago
+| Decimal Type       | Yes       | Yes         | ?                           | ?                               |
+| `binlog_checksum`  | Yes       | Yes         | Yes                         | Yes                             |
+| `binlog_row_image` | Yes       | Yes         | Yes                         | Yes                             |
 | Column Filter      | Yes       | Yes         | No                          | No                              |
-| MariaDB support    | No        | ???         | ???                         |                                |
-| MySQL 5.x support  | Yes       | Yes         | Yes                         | Yes                            | Yes
-| MySQL 8.x support  | No ([WIP](https://github.com/tarantool/libslave/pulls))   | ???                        | No                   
+| MariaDB support    | No        | ???         | ???                         |                                 |
+| MySQL 5.x support  | Yes       | Yes         | Yes                         | Yes                             | Yes
+| MySQL 8.x support  | No ([WIP](https://github.com/tarantool/libslave/pulls))   | ???                         | No                   
 | Using Git Submodules | Yes     | No          | No                          |    No                           | No
+| GTID support       | No        | Yes         | ?                           | ?                               | ?
